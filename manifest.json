@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "packs": [
   {
    "id": "horof-easy-0001",
@@ -16,6 +16,13 @@
    "n": 169
   },
   {
+   "id": "horof-easy-0003",
+   "game": "horof",
+   "level": "easy",
+   "file": "packs/horof/easy-0003.json",
+   "n": 27
+  },
+  {
    "id": "horof-hard-0001",
    "game": "horof",
    "level": "hard",
@@ -30,6 +37,13 @@
    "n": 174
   },
   {
+   "id": "horof-hard-0003",
+   "game": "horof",
+   "level": "hard",
+   "file": "packs/horof/hard-0003.json",
+   "n": 25
+  },
+  {
    "id": "horof-medium-0001",
    "game": "horof",
    "level": "medium",
@@ -42,6 +56,13 @@
    "level": "medium",
    "file": "packs/horof/medium-0002.json",
    "n": 168
+  },
+  {
+   "id": "horof-medium-0003",
+   "game": "horof",
+   "level": "medium",
+   "file": "packs/horof/medium-0003.json",
+   "n": 30
   },
   {
    "id": "quiz-easy-0001",
@@ -142,6 +163,13 @@
    "n": 164
   },
   {
+   "id": "wordle-easy-0003",
+   "game": "wordle",
+   "level": "easy",
+   "file": "packs/wordle/easy-0003.json",
+   "n": 11
+  },
+  {
    "id": "wordle-hard-0001",
    "game": "wordle",
    "level": "hard",
@@ -156,6 +184,13 @@
    "n": 179
   },
   {
+   "id": "wordle-hard-0003",
+   "game": "wordle",
+   "level": "hard",
+   "file": "packs/wordle/hard-0003.json",
+   "n": 12
+  },
+  {
    "id": "wordle-medium-0001",
    "game": "wordle",
    "level": "medium",
@@ -168,6 +203,13 @@
    "level": "medium",
    "file": "packs/wordle/medium-0002.json",
    "n": 185
+  },
+  {
+   "id": "wordle-medium-0003",
+   "game": "wordle",
+   "level": "medium",
+   "file": "packs/wordle/medium-0003.json",
+   "n": 12
   }
  ]
 }

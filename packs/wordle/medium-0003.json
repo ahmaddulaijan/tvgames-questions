@@ -1,0 +1,67 @@
+{
+ "id": "wordle-medium-0003",
+ "game": "wordle",
+ "level": "medium",
+ "items": [
+  {
+   "id": "wordle-medium-0003-001",
+   "w": "مملكة",
+   "n": 5
+  },
+  {
+   "id": "wordle-medium-0003-002",
+   "w": "عاصمة",
+   "n": 5
+  },
+  {
+   "id": "wordle-medium-0003-003",
+   "w": "ضاحية",
+   "n": 5
+  },
+  {
+   "id": "wordle-medium-0003-004",
+   "w": "تعداد",
+   "n": 5
+  },
+  {
+   "id": "wordle-medium-0003-005",
+   "w": "مصفاة",
+   "n": 5
+  },
+  {
+   "id": "wordle-medium-0003-006",
+   "w": "طوابع",
+   "n": 5
+  },
+  {
+   "id": "wordle-medium-0003-007",
+   "w": "محافظة",
+   "n": 6
+  },
+  {
+   "id": "wordle-medium-0003-008",
+   "w": "تجارية",
+   "n": 6
+  },
+  {
+   "id": "wordle-medium-0003-009",
+   "w": "صناعية",
+   "n": 6
+  },
+  {
+   "id": "wordle-medium-0003-010",
+   "w": "مشاورة",
+   "n": 6
+  },
+  {
+   "id": "wordle-medium-0003-011",
+   "w": "مدربون",
+   "n": 6
+  },
+  {
+   "id": "wordle-medium-0003-012",
+   "w": "معارضة",
+   "n": 6
+  }
+ ]
+}
