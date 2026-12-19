@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "packs": [
   {
    "id": "horof-easy-0001",
@@ -51,6 +51,13 @@
    "n": 190
   },
   {
+   "id": "quiz-easy-0002",
+   "game": "quiz",
+   "level": "easy",
+   "file": "packs/quiz/easy-0002.json",
+   "n": 148
+  },
+  {
    "id": "quiz-hard-0001",
    "game": "quiz",
    "level": "hard",
@@ -58,11 +65,25 @@
    "n": 156
   },
   {
+   "id": "quiz-hard-0002",
+   "game": "quiz",
+   "level": "hard",
+   "file": "packs/quiz/hard-0002.json",
+   "n": 167
+  },
+  {
    "id": "quiz-medium-0001",
    "game": "quiz",
    "level": "medium",
    "file": "packs/quiz/medium-0001.json",
    "n": 190
+  },
+  {
+   "id": "quiz-medium-0002",
+   "game": "quiz",
+   "level": "medium",
+   "file": "packs/quiz/medium-0002.json",
+   "n": 150
   },
   {
    "id": "seenjeem-easy-0001",
