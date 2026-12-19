@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 10,
  "packs": [
   {
    "id": "horof-easy-0001",
@@ -93,6 +93,13 @@
    "n": 141
   },
   {
+   "id": "seenjeem-easy-0002",
+   "game": "seenjeem",
+   "level": "easy",
+   "file": "packs/seenjeem/easy-0002.json",
+   "n": 147
+  },
+  {
    "id": "seenjeem-hard-0001",
    "game": "seenjeem",
    "level": "hard",
@@ -100,11 +107,25 @@
    "n": 142
   },
   {
+   "id": "seenjeem-hard-0002",
+   "game": "seenjeem",
+   "level": "hard",
+   "file": "packs/seenjeem/hard-0002.json",
+   "n": 147
+  },
+  {
    "id": "seenjeem-medium-0001",
    "game": "seenjeem",
    "level": "medium",
    "file": "packs/seenjeem/medium-0001.json",
    "n": 143
+  },
+  {
+   "id": "seenjeem-medium-0002",
+   "game": "seenjeem",
+   "level": "medium",
+   "file": "packs/seenjeem/medium-0002.json",
+   "n": 153
   },
   {
    "id": "wordle-easy-0001",
