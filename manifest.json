@@ -51,13 +51,6 @@
    "n": 190
   },
   {
-   "id": "quiz-easy-0002",
-   "game": "quiz",
-   "level": "easy",
-   "file": "packs/quiz/easy-0002.json",
-   "n": 150
-  },
-  {
    "id": "quiz-hard-0001",
    "game": "quiz",
    "level": "hard",
@@ -65,25 +58,11 @@
    "n": 156
   },
   {
-   "id": "quiz-hard-0002",
-   "game": "quiz",
-   "level": "hard",
-   "file": "packs/quiz/hard-0002.json",
-   "n": 169
-  },
-  {
    "id": "quiz-medium-0001",
    "game": "quiz",
    "level": "medium",
    "file": "packs/quiz/medium-0001.json",
    "n": 190
-  },
-  {
-   "id": "quiz-medium-0002",
-   "game": "quiz",
-   "level": "medium",
-   "file": "packs/quiz/medium-0002.json",
-   "n": 152
   },
   {
    "id": "seenjeem-easy-0001",
