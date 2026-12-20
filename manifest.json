@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "packs": [
   {
    "id": "horof-easy-0001",
@@ -65,6 +65,20 @@
    "n": 30
   },
   {
+   "id": "horof-medium-0004",
+   "game": "horof",
+   "level": "medium",
+   "file": "packs/horof/medium-0004.json",
+   "n": 250
+  },
+  {
+   "id": "horof-medium-0005",
+   "game": "horof",
+   "level": "medium",
+   "file": "packs/horof/medium-0005.json",
+   "n": 84
+  },
+  {
    "id": "quiz-easy-0001",
    "game": "quiz",
    "level": "easy",
@@ -105,6 +119,13 @@
    "level": "medium",
    "file": "packs/quiz/medium-0002.json",
    "n": 150
+  },
+  {
+   "id": "quiz-medium-0003",
+   "game": "quiz",
+   "level": "medium",
+   "file": "packs/quiz/medium-0003.json",
+   "n": 100
   },
   {
    "id": "seenjeem-easy-0001",
@@ -170,6 +191,48 @@
    "n": 58
   },
   {
+   "id": "seenjeem-medium-0004",
+   "game": "seenjeem",
+   "level": "medium",
+   "file": "packs/seenjeem/medium-0004.json",
+   "n": 250
+  },
+  {
+   "id": "seenjeem-medium-0005",
+   "game": "seenjeem",
+   "level": "medium",
+   "file": "packs/seenjeem/medium-0005.json",
+   "n": 250
+  },
+  {
+   "id": "seenjeem-medium-0006",
+   "game": "seenjeem",
+   "level": "medium",
+   "file": "packs/seenjeem/medium-0006.json",
+   "n": 250
+  },
+  {
+   "id": "seenjeem-medium-0007",
+   "game": "seenjeem",
+   "level": "medium",
+   "file": "packs/seenjeem/medium-0007.json",
+   "n": 250
+  },
+  {
+   "id": "seenjeem-medium-0008",
+   "game": "seenjeem",
+   "level": "medium",
+   "file": "packs/seenjeem/medium-0008.json",
+   "n": 250
+  },
+  {
+   "id": "seenjeem-medium-0009",
+   "game": "seenjeem",
+   "level": "medium",
+   "file": "packs/seenjeem/medium-0009.json",
+   "n": 5
+  },
+  {
    "id": "wordle-easy-0001",
    "game": "wordle",
    "level": "easy",
@@ -189,6 +252,20 @@
    "level": "easy",
    "file": "packs/wordle/easy-0003.json",
    "n": 11
+  },
+  {
+   "id": "wordle-easy-0004",
+   "game": "wordle",
+   "level": "easy",
+   "file": "packs/wordle/easy-0004.json",
+   "n": 250
+  },
+  {
+   "id": "wordle-easy-0005",
+   "game": "wordle",
+   "level": "easy",
+   "file": "packs/wordle/easy-0005.json",
+   "n": 40
   },
   {
    "id": "wordle-hard-0001",
@@ -212,6 +289,20 @@
    "n": 12
   },
   {
+   "id": "wordle-hard-0004",
+   "game": "wordle",
+   "level": "hard",
+   "file": "packs/wordle/hard-0004.json",
+   "n": 250
+  },
+  {
+   "id": "wordle-hard-0005",
+   "game": "wordle",
+   "level": "hard",
+   "file": "packs/wordle/hard-0005.json",
+   "n": 14
+  },
+  {
    "id": "wordle-medium-0001",
    "game": "wordle",
    "level": "medium",
@@ -231,6 +322,20 @@
    "level": "medium",
    "file": "packs/wordle/medium-0003.json",
    "n": 12
+  },
+  {
+   "id": "wordle-medium-0004",
+   "game": "wordle",
+   "level": "medium",
+   "file": "packs/wordle/medium-0004.json",
+   "n": 250
+  },
+  {
+   "id": "wordle-medium-0005",
+   "game": "wordle",
+   "level": "medium",
+   "file": "packs/wordle/medium-0005.json",
+   "n": 50
   }
  ]
 }

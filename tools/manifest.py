@@ -3,7 +3,8 @@
     python -I tools/manifest.py
 
 Fails (exit 1) on invalid JSON, a duplicate id anywhere, a missing field, a question without «؟»,
-a horof answer that does not start with its letter, or a wordle word of the wrong length.
+a horof answer that does not start with its letter, a wordle word of the wrong length, or a bad
+"img" (it names a picture shipped inside the app, so it must be a plain file name).
 """
 import json
 import os
@@ -57,7 +58,12 @@ def main():
                         errors.append('%s %s: answer %r does not start with %s' % (rel, i, it.get('a'), it.get('l')))
                 if game == 'wordle' and len(it.get('w', '')) != it.get('n'):
                     errors.append('%s %s: %r is not %s letters' % (rel, i, it.get('w'), it.get('n')))
-                key = (game, fold(it.get('q', it.get('w', ''))).strip())
+                img = it.get('img', '')
+                if img and (not isinstance(img, str) or '/' in img or '\\' in img or img.startswith('.')):
+                    errors.append('%s %s: bad img %r' % (rel, i, img))
+                # «من هذه الشخصية؟» is asked of every picture, so the picture is part of what makes
+                # a question its own; without it, every image question would look like a duplicate.
+                key = (game, fold(it.get('q', it.get('w', ''))).strip(), img)
                 if key in texts:
                     errors.append('%s %s: same text as %s' % (rel, i, texts[key]))
                 texts[key] = i

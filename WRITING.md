@@ -32,5 +32,9 @@ Each item has a unique "id" = "<game>-<level>-NNNN-<index 3 digits>", e.g. "quiz
   (vary the position of the right answer evenly)
 - seenjeem: {"id", "cat", "p": 200|400|600, "q", "a"}   categories: the 13 of the built-in bank
 - horof: {"id", "l": letter, "q", "a"}   the answer starts with the letter l (ignoring «ال»), one word or a short name
+- A seenjeem item may also carry "img": the file name of a picture **shipped inside the app**
+  (assets/img/), e.g. "mario_mario.png". The question is then «من هذه الشخصية؟» and the picture is
+  what makes it unique, so the same wording may repeat as long as the picture differs. Never invent
+  an img: only names that already exist in the app.
 - wordle: {"id", "w", "n"}   a real, common Arabic word of exactly n letters (n = 5, 6 or 7) after folding أ إ آ -> ا;
   letters ء ؤ ئ ة ى count as letters; no diacritics, no spaces, no proper names

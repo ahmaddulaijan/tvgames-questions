@@ -1,0 +1,47 @@
+{
+ "id": "seenjeem-medium-0009",
+ "game": "seenjeem",
+ "level": "medium",
+ "items": [
+  {
+   "id": "seenjeem-medium-0009-001",
+   "cat": "شخصيات Inside Out",
+   "p": 400,
+   "q": "من هذه الشخصية؟",
+   "a": "بينغ بونغ (Bing Bong)",
+   "img": "io_bingbong.webp"
+  },
+  {
+   "id": "seenjeem-medium-0009-002",
+   "cat": "شخصيات Inside Out",
+   "p": 400,
+   "q": "من هذه الشخصية؟",
+   "a": "القلق (Anxiety)",
+   "img": "io_anxiety.webp"
+  },
+  {
+   "id": "seenjeem-medium-0009-003",
+   "cat": "شخصيات Inside Out",
+   "p": 600,
+   "q": "من هذه الشخصية؟",
+   "a": "الإحراج (Embarrassment)",
+   "img": "io_embarrassment.webp"
+  },
+  {
+   "id": "seenjeem-medium-0009-004",
+   "cat": "شخصيات Inside Out",
+   "p": 600,
+   "q": "من هذه الشخصية؟",
+   "a": "الحسد (Envy)",
+   "img": "io_envy.webp"
+  },
+  {
+   "id": "seenjeem-medium-0009-005",
+   "cat": "شخصيات Inside Out",
+   "p": 600,
+   "q": "من هذه الشخصية؟",
+   "a": "الحنين (Nostalgia)",
+   "img": "io_nostalgia.webp"
+  }
+ ]
+}
