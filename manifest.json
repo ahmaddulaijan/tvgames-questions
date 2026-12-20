@@ -1,6 +1,13 @@
 {
- "version": 13,
+ "version": 14,
  "packs": [
+  {
+   "id": "act-medium-0001",
+   "game": "act",
+   "level": "medium",
+   "file": "packs/act/medium-0001.json",
+   "n": 110
+  },
   {
    "id": "horof-easy-0001",
    "game": "horof",
@@ -77,6 +84,20 @@
    "level": "medium",
    "file": "packs/horof/medium-0005.json",
    "n": 84
+  },
+  {
+   "id": "liar-medium-0001",
+   "game": "liar",
+   "level": "medium",
+   "file": "packs/liar/medium-0001.json",
+   "n": 76
+  },
+  {
+   "id": "order-medium-0001",
+   "game": "order",
+   "level": "medium",
+   "file": "packs/order/medium-0001.json",
+   "n": 36
   },
   {
    "id": "quiz-easy-0001",
@@ -231,6 +252,27 @@
    "level": "medium",
    "file": "packs/seenjeem/medium-0009.json",
    "n": 5
+  },
+  {
+   "id": "taboo-medium-0001",
+   "game": "taboo",
+   "level": "medium",
+   "file": "packs/taboo/medium-0001.json",
+   "n": 108
+  },
+  {
+   "id": "truefalse-medium-0001",
+   "game": "truefalse",
+   "level": "medium",
+   "file": "packs/truefalse/medium-0001.json",
+   "n": 74
+  },
+  {
+   "id": "whois-medium-0001",
+   "game": "whois",
+   "level": "medium",
+   "file": "packs/whois/medium-0001.json",
+   "n": 70
   },
   {
    "id": "wordle-easy-0001",

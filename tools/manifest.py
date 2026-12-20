@@ -2,9 +2,12 @@
 
     python -I tools/manifest.py
 
-Fails (exit 1) on invalid JSON, a duplicate id anywhere, a missing field, a question without «؟»,
-a horof answer that does not start with its letter, a wordle word of the wrong length, or a bad
-"img" (it names a picture shipped inside the app, so it must be a plain file name).
+Fails (exit 1) on invalid JSON, a duplicate id anywhere, a missing field, a question without «؟»
+in the games that ask one, a horof answer that does not start with its letter, a wordle word of the
+wrong length, a bad "img" (it names a picture shipped inside the app, so it must be a plain file
+name), a taboo card whose banned list is the wrong size or gives the word away, an order card
+without a real sequence, a true/false card whose "t" is not a boolean, or a liar question that
+contains its own answer.
 """
 import json
 import os
@@ -12,7 +15,22 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FIELDS = {'quiz': ('cat', 'q', 'a', 'c'), 'seenjeem': ('cat', 'p', 'q', 'a'), 'horof': ('l', 'q', 'a'), 'wordle': ('w', 'n')}
+FIELDS = {
+    'quiz': ('cat', 'q', 'a', 'c'),
+    'seenjeem': ('cat', 'p', 'q', 'a'),
+    'horof': ('l', 'q', 'a'),
+    'wordle': ('w', 'n'),
+    # The room games. Their packs ride in the same manifest, and a build that does not know a game
+    # simply never pools it.
+    'liar': ('q', 'a'),
+    'taboo': ('w', 'no'),
+    'act': ('w',),
+    'order': ('q', 'a'),
+    'truefalse': ('q', 't'),
+    'whois': ('q',),
+}
+# Only these ask a question; order tells you to put things in order and truefalse states a fact.
+ASKS = ('quiz', 'seenjeem', 'horof', 'liar', 'whois')
 LEVELS = ('easy', 'medium', 'hard')
 
 
@@ -48,7 +66,7 @@ def main():
                 for k in FIELDS[game]:
                     if k not in it:
                         errors.append('%s %s: missing %s' % (rel, i, k))
-                if 'q' in it and not it['q'].rstrip().endswith('؟'):
+                if game in ASKS and 'q' in it and not it['q'].rstrip().endswith('؟'):
                     errors.append('%s %s: question does not end with ؟' % (rel, i))
                 if game == 'quiz' and (len(it.get('a', [])) != 4 or it.get('c') not in (0, 1, 2, 3)):
                     errors.append('%s %s: needs 4 options and c 0-3' % (rel, i))
@@ -58,6 +76,27 @@ def main():
                         errors.append('%s %s: answer %r does not start with %s' % (rel, i, it.get('a'), it.get('l')))
                 if game == 'wordle' and len(it.get('w', '')) != it.get('n'):
                     errors.append('%s %s: %r is not %s letters' % (rel, i, it.get('w'), it.get('n')))
+                if game == 'taboo':
+                    no = it.get('no', [])
+                    if not isinstance(no, list) or not 2 <= len(no) <= 5:
+                        errors.append('%s %s: needs 2-5 banned words' % (rel, i))
+                    elif any(not isinstance(x, str) or not x.strip() for x in no):
+                        errors.append('%s %s: a banned word is empty' % (rel, i))
+                    # A banned word that is the card itself leaves nothing to describe.
+                    elif any(fold(x.strip()) == fold(it.get('w', '').strip()) for x in no):
+                        errors.append('%s %s: a banned word is the card itself' % (rel, i))
+                if game == 'order':
+                    a = it.get('a', [])
+                    if not isinstance(a, list) or not 3 <= len(a) <= 6:
+                        errors.append('%s %s: needs 3-6 things to order' % (rel, i))
+                    elif len({fold(x.strip()) for x in a if isinstance(x, str)}) != len(a):
+                        errors.append('%s %s: the things to order repeat' % (rel, i))
+                if game == 'truefalse' and not isinstance(it.get('t'), bool):
+                    errors.append('%s %s: t must be true or false' % (rel, i))
+                # A liar question that holds its own answer cannot be lied about.
+                if game == 'liar' and fold(it.get('a', '').strip()) and \
+                        fold(it.get('a', '').strip()) in fold(it.get('q', '')):
+                    errors.append('%s %s: the question contains its answer' % (rel, i))
                 img = it.get('img', '')
                 if img and (not isinstance(img, str) or '/' in img or '\\' in img or img.startswith('.')):
                     errors.append('%s %s: bad img %r' % (rel, i, img))

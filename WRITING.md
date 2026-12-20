@@ -38,3 +38,27 @@ Each item has a unique "id" = "<game>-<level>-NNNN-<index 3 digits>", e.g. "quiz
   an img: only names that already exist in the app.
 - wordle: {"id", "w", "n"}   a real, common Arabic word of exactly n letters (n = 5, 6 or 7) after folding أ إ آ -> ا;
   letters ء ؤ ئ ة ى count as letters; no diacritics, no spaces, no proper names
+
+### The room games
+These are played by the whole room rather than against a bank of right answers, so they have their
+own shapes. All of them use level "medium": they have no easy/hard split. A build that does not
+know one of these games simply never uses its pack, so adding to them is always safe.
+- liar (من الكذاب؟): {"id", "q", "a"}
+  A question nobody in the room knows, whose real answer sounds ordinary once heard — that is what
+  makes an invented answer believable. One or two words. The answer must NOT appear inside the
+  question, or there is nothing to lie about. Ends with «؟».
+- taboo (اشرح ولا تقول): {"id", "w", "no": [2-5]}
+  "w" is the thing to describe; "no" are the words the describer may not say. They must be the
+  words anyone would reach for first — that is the whole game. None of them may be "w" itself.
+- act (مثّلها): {"id", "w"}
+  Something that can be acted out silently, usually a short action («يغسل سيارته»), not a noun.
+  A nine-year-old has to be able to act it in a living room with nothing in their hands.
+- order (رتّبها صح): {"id", "q", "a": [3-6 in the right order], "ends"}
+  "a" is the correct sequence, and "ends" names the two ends («الأصغر ← الأكبر»). Only sequences
+  nobody argues about: size, time, distance, steps of something. No «؟» needed — it is an order.
+- truefalse (صح ولا غلط): {"id", "q", "t": true|false, "why"}
+  A plain statement, not a question, so no «؟». "t" must be a real boolean. "why" is one short
+  line shown after the answer; leave it "" when the statement needs none. Roughly half true.
+- whois (مين فينا؟): {"id", "q"}
+  A question about the people in the room, with no answer at all. Every one must be warm: a
+  compliment or a laugh, never a dig — this is a game a family plays together.
