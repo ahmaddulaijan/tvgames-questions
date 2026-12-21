@@ -1,5 +1,5 @@
 {
- "version": 14,
+ "version": 16,
  "packs": [
   {
    "id": "act-medium-0001",
@@ -7,6 +7,34 @@
    "level": "medium",
    "file": "packs/act/medium-0001.json",
    "n": 110
+  },
+  {
+   "id": "act-medium-0002",
+   "game": "act",
+   "level": "medium",
+   "file": "packs/act/medium-0002.json",
+   "n": 200
+  },
+  {
+   "id": "act-medium-0003",
+   "game": "act",
+   "level": "medium",
+   "file": "packs/act/medium-0003.json",
+   "n": 200
+  },
+  {
+   "id": "act-medium-0004",
+   "game": "act",
+   "level": "medium",
+   "file": "packs/act/medium-0004.json",
+   "n": 200
+  },
+  {
+   "id": "act-medium-0005",
+   "game": "act",
+   "level": "medium",
+   "file": "packs/act/medium-0005.json",
+   "n": 96
   },
   {
    "id": "horof-easy-0001",
@@ -93,11 +121,67 @@
    "n": 76
   },
   {
+   "id": "liar-medium-0002",
+   "game": "liar",
+   "level": "medium",
+   "file": "packs/liar/medium-0002.json",
+   "n": 200
+  },
+  {
+   "id": "liar-medium-0003",
+   "game": "liar",
+   "level": "medium",
+   "file": "packs/liar/medium-0003.json",
+   "n": 200
+  },
+  {
+   "id": "liar-medium-0004",
+   "game": "liar",
+   "level": "medium",
+   "file": "packs/liar/medium-0004.json",
+   "n": 200
+  },
+  {
+   "id": "liar-medium-0005",
+   "game": "liar",
+   "level": "medium",
+   "file": "packs/liar/medium-0005.json",
+   "n": 124
+  },
+  {
    "id": "order-medium-0001",
    "game": "order",
    "level": "medium",
    "file": "packs/order/medium-0001.json",
    "n": 36
+  },
+  {
+   "id": "order-medium-0002",
+   "game": "order",
+   "level": "medium",
+   "file": "packs/order/medium-0002.json",
+   "n": 200
+  },
+  {
+   "id": "order-medium-0003",
+   "game": "order",
+   "level": "medium",
+   "file": "packs/order/medium-0003.json",
+   "n": 200
+  },
+  {
+   "id": "order-medium-0004",
+   "game": "order",
+   "level": "medium",
+   "file": "packs/order/medium-0004.json",
+   "n": 200
+  },
+  {
+   "id": "order-medium-0005",
+   "game": "order",
+   "level": "medium",
+   "file": "packs/order/medium-0005.json",
+   "n": 164
   },
   {
    "id": "quiz-easy-0001",
@@ -261,6 +345,34 @@
    "n": 108
   },
   {
+   "id": "taboo-medium-0002",
+   "game": "taboo",
+   "level": "medium",
+   "file": "packs/taboo/medium-0002.json",
+   "n": 200
+  },
+  {
+   "id": "taboo-medium-0003",
+   "game": "taboo",
+   "level": "medium",
+   "file": "packs/taboo/medium-0003.json",
+   "n": 200
+  },
+  {
+   "id": "taboo-medium-0004",
+   "game": "taboo",
+   "level": "medium",
+   "file": "packs/taboo/medium-0004.json",
+   "n": 200
+  },
+  {
+   "id": "taboo-medium-0005",
+   "game": "taboo",
+   "level": "medium",
+   "file": "packs/taboo/medium-0005.json",
+   "n": 96
+  },
+  {
    "id": "truefalse-medium-0001",
    "game": "truefalse",
    "level": "medium",
@@ -268,11 +380,67 @@
    "n": 74
   },
   {
+   "id": "truefalse-medium-0002",
+   "game": "truefalse",
+   "level": "medium",
+   "file": "packs/truefalse/medium-0002.json",
+   "n": 200
+  },
+  {
+   "id": "truefalse-medium-0003",
+   "game": "truefalse",
+   "level": "medium",
+   "file": "packs/truefalse/medium-0003.json",
+   "n": 200
+  },
+  {
+   "id": "truefalse-medium-0004",
+   "game": "truefalse",
+   "level": "medium",
+   "file": "packs/truefalse/medium-0004.json",
+   "n": 200
+  },
+  {
+   "id": "truefalse-medium-0005",
+   "game": "truefalse",
+   "level": "medium",
+   "file": "packs/truefalse/medium-0005.json",
+   "n": 128
+  },
+  {
    "id": "whois-medium-0001",
    "game": "whois",
    "level": "medium",
    "file": "packs/whois/medium-0001.json",
    "n": 70
+  },
+  {
+   "id": "whois-medium-0002",
+   "game": "whois",
+   "level": "medium",
+   "file": "packs/whois/medium-0002.json",
+   "n": 200
+  },
+  {
+   "id": "whois-medium-0003",
+   "game": "whois",
+   "level": "medium",
+   "file": "packs/whois/medium-0003.json",
+   "n": 200
+  },
+  {
+   "id": "whois-medium-0004",
+   "game": "whois",
+   "level": "medium",
+   "file": "packs/whois/medium-0004.json",
+   "n": 200
+  },
+  {
+   "id": "whois-medium-0005",
+   "game": "whois",
+   "level": "medium",
+   "file": "packs/whois/medium-0005.json",
+   "n": 132
   },
   {
    "id": "wordle-easy-0001",
