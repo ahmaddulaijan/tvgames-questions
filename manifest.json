@@ -1,5 +1,5 @@
 {
- "version": 16,
+ "version": 17,
  "packs": [
   {
    "id": "act-medium-0001",
@@ -58,6 +58,13 @@
    "n": 27
   },
   {
+   "id": "horof-easy-0010",
+   "game": "horof",
+   "level": "easy",
+   "file": "packs/horof/easy-0010.json",
+   "n": 82
+  },
+  {
    "id": "horof-hard-0001",
    "game": "horof",
    "level": "hard",
@@ -77,6 +84,13 @@
    "level": "hard",
    "file": "packs/horof/hard-0003.json",
    "n": 25
+  },
+  {
+   "id": "horof-hard-0010",
+   "game": "horof",
+   "level": "hard",
+   "file": "packs/horof/hard-0010.json",
+   "n": 83
   },
   {
    "id": "horof-medium-0001",
@@ -111,6 +125,13 @@
    "game": "horof",
    "level": "medium",
    "file": "packs/horof/medium-0005.json",
+   "n": 84
+  },
+  {
+   "id": "horof-medium-0010",
+   "game": "horof",
+   "level": "medium",
+   "file": "packs/horof/medium-0010.json",
    "n": 84
   },
   {
@@ -198,6 +219,13 @@
    "n": 148
   },
   {
+   "id": "quiz-easy-0010",
+   "game": "quiz",
+   "level": "easy",
+   "file": "packs/quiz/easy-0010.json",
+   "n": 122
+  },
+  {
    "id": "quiz-hard-0001",
    "game": "quiz",
    "level": "hard",
@@ -210,6 +238,13 @@
    "level": "hard",
    "file": "packs/quiz/hard-0002.json",
    "n": 167
+  },
+  {
+   "id": "quiz-hard-0010",
+   "game": "quiz",
+   "level": "hard",
+   "file": "packs/quiz/hard-0010.json",
+   "n": 125
   },
   {
    "id": "quiz-medium-0001",
@@ -233,6 +268,13 @@
    "n": 100
   },
   {
+   "id": "quiz-medium-0010",
+   "game": "quiz",
+   "level": "medium",
+   "file": "packs/quiz/medium-0010.json",
+   "n": 125
+  },
+  {
    "id": "seenjeem-easy-0001",
    "game": "seenjeem",
    "level": "easy",
@@ -254,6 +296,13 @@
    "n": 59
   },
   {
+   "id": "seenjeem-easy-0010",
+   "game": "seenjeem",
+   "level": "easy",
+   "file": "packs/seenjeem/easy-0010.json",
+   "n": 149
+  },
+  {
    "id": "seenjeem-hard-0001",
    "game": "seenjeem",
    "level": "hard",
@@ -273,6 +322,13 @@
    "level": "hard",
    "file": "packs/seenjeem/hard-0003.json",
    "n": 58
+  },
+  {
+   "id": "seenjeem-hard-0010",
+   "game": "seenjeem",
+   "level": "hard",
+   "file": "packs/seenjeem/hard-0010.json",
+   "n": 154
   },
   {
    "id": "seenjeem-medium-0001",
@@ -336,6 +392,13 @@
    "level": "medium",
    "file": "packs/seenjeem/medium-0009.json",
    "n": 5
+  },
+  {
+   "id": "seenjeem-medium-0010",
+   "game": "seenjeem",
+   "level": "medium",
+   "file": "packs/seenjeem/medium-0010.json",
+   "n": 154
   },
   {
    "id": "taboo-medium-0001",
@@ -478,6 +541,13 @@
    "n": 40
   },
   {
+   "id": "wordle-easy-0010",
+   "game": "wordle",
+   "level": "easy",
+   "file": "packs/wordle/easy-0010.json",
+   "n": 72
+  },
+  {
    "id": "wordle-hard-0001",
    "game": "wordle",
    "level": "hard",
@@ -513,6 +583,13 @@
    "n": 14
   },
   {
+   "id": "wordle-hard-0010",
+   "game": "wordle",
+   "level": "hard",
+   "file": "packs/wordle/hard-0010.json",
+   "n": 79
+  },
+  {
    "id": "wordle-medium-0001",
    "game": "wordle",
    "level": "medium",
@@ -546,6 +623,13 @@
    "level": "medium",
    "file": "packs/wordle/medium-0005.json",
    "n": 50
+  },
+  {
+   "id": "wordle-medium-0010",
+   "game": "wordle",
+   "level": "medium",
+   "file": "packs/wordle/medium-0010.json",
+   "n": 78
   }
  ]
 }
