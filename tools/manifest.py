@@ -9,6 +9,7 @@ name), a taboo card whose banned list is the wrong size or gives the word away, 
 without a real sequence, a true/false card whose "t" is not a boolean, or a liar question that
 contains its own answer.
 """
+import hashlib
 import json
 import os
 import re
@@ -58,7 +59,8 @@ def main():
             rel = 'packs/%s/%s' % (game, name)
             try:
                 with open(os.path.join(folder, name), encoding='utf-8') as f:
-                    p = json.load(f)
+                    raw = f.read()
+                p = json.loads(raw)
             except Exception as e:
                 errors.append('%s: bad JSON (%s)' % (rel, e))
                 continue
@@ -122,7 +124,13 @@ def main():
                 texts[key] = i
             row = {'id': p['id'], 'game': game, 'level': level, 'file': rel,
                    'n': len(p.get('items', []))}
-            (house if game in HOUSE else packs).append(row)
+            if game in HOUSE:
+                # A house pack the TV already holds is skipped by name, so a corrected file needs
+                # a new name: "sum" is what changed and "rev" is what renames it on the TV.
+                row['sum'] = hashlib.sha1(raw.encode('utf-8')).hexdigest()[:12]
+                house.append(row)
+            else:
+                packs.append(row)
     # Every category of a board game needs two questions at each value, or it is never dealt.
     for game in BOARD:
         folder = os.path.join(ROOT, 'packs', game)
@@ -150,6 +158,15 @@ def main():
             old = json.load(f)
     except Exception:
         old = {'version': 0, 'packs': []}
+    was = {p['id']: p for p in old.get('house', [])}
+    for row in house:
+        before = was.get(row['id'])
+        if before is None:
+            row['rev'] = 1
+        elif before.get('sum') == row['sum']:
+            row['rev'] = before.get('rev', 1)
+        else:
+            row['rev'] = before.get('rev', 1) + 1
     same = old.get('packs') == packs and old.get('house', []) == house
     version = old.get('version', 0) + (0 if same else 1)
     out = {'version': version, 'packs': packs}
