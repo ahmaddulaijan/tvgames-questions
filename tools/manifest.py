@@ -28,9 +28,17 @@ FIELDS = {
     'order': ('q', 'a'),
     'truefalse': ('q', 't'),
     'whois': ('q',),
+    # A سين جيم collection of its own: same card, its own board. The name has to start with
+    # "seenjeem-" for the TV to find it, and these go in the manifest's "house" list instead of
+    # "packs", so the webOS build at the other house never downloads them.
+    'seenjeem-bait': ('cat', 'p', 'q', 'a'),
 }
+HOUSE = ('seenjeem-bait',)
+# Both سين جيم folders deal a board of 200 / 400 / 600, two questions at each value.
+BOARD = ('seenjeem', 'seenjeem-bait')
 # Only these ask a question; order tells you to put things in order and truefalse states a fact.
-ASKS = ('quiz', 'seenjeem', 'horof', 'liar', 'whois')
+ENDS = ('؟', '.', '»')
+ASKS = ('quiz', 'seenjeem', 'seenjeem-bait', 'horof', 'liar', 'whois')
 LEVELS = ('easy', 'medium', 'hard')
 
 
@@ -39,7 +47,7 @@ def fold(s):
 
 
 def main():
-    errors, packs, ids, texts = [], [], set(), {}
+    errors, packs, house, ids, texts = [], [], [], set(), {}
     for game in sorted(FIELDS):
         folder = os.path.join(ROOT, 'packs', game)
         if not os.path.isdir(folder):
@@ -58,6 +66,10 @@ def main():
             if p.get('game') != game or level not in LEVELS or not p.get('id'):
                 errors.append('%s: game/level/id header wrong' % rel)
                 continue
+            # A collection names itself on every one of its packs; the TV shows that name.
+            if game in HOUSE and not p.get('set'):
+                errors.append('%s: a house pack needs a "set" name' % rel)
+                continue
             for it in p.get('items', []):
                 i = it.get('id')
                 if not i or i in ids:
@@ -66,8 +78,8 @@ def main():
                 for k in FIELDS[game]:
                     if k not in it:
                         errors.append('%s %s: missing %s' % (rel, i, k))
-                if game in ASKS and 'q' in it and not it['q'].rstrip().endswith('؟'):
-                    errors.append('%s %s: question does not end with ؟' % (rel, i))
+                if game in ASKS and 'q' in it and not it['q'].rstrip().endswith(ENDS):
+                    errors.append('%s %s: question does not end with ؟ . or »' % (rel, i))
                 if game == 'quiz' and (len(it.get('a', [])) != 4 or it.get('c') not in (0, 1, 2, 3)):
                     errors.append('%s %s: needs 4 options and c 0-3' % (rel, i))
                 if game == 'horof':
@@ -91,6 +103,8 @@ def main():
                         errors.append('%s %s: needs 3-6 things to order' % (rel, i))
                     elif len({fold(x.strip()) for x in a if isinstance(x, str)}) != len(a):
                         errors.append('%s %s: the things to order repeat' % (rel, i))
+                if game in BOARD and it.get('p') not in (200, 400, 600):
+                    errors.append('%s %s: p must be 200, 400 or 600' % (rel, i))
                 if game == 'truefalse' and not isinstance(it.get('t'), bool):
                     errors.append('%s %s: t must be true or false' % (rel, i))
                 # A liar question that holds its own answer cannot be lied about.
@@ -106,7 +120,27 @@ def main():
                 if key in texts:
                     errors.append('%s %s: same text as %s' % (rel, i, texts[key]))
                 texts[key] = i
-            packs.append({'id': p['id'], 'game': game, 'level': level, 'file': rel, 'n': len(p.get('items', []))})
+            row = {'id': p['id'], 'game': game, 'level': level, 'file': rel,
+                   'n': len(p.get('items', []))}
+            (house if game in HOUSE else packs).append(row)
+    # Every category of a board game needs two questions at each value, or it is never dealt.
+    for game in BOARD:
+        folder = os.path.join(ROOT, 'packs', game)
+        if not os.path.isdir(folder):
+            continue
+        tally = {}
+        for name in sorted(os.listdir(folder)):
+            if not name.endswith('.json'):
+                continue
+            with open(os.path.join(folder, name), encoding='utf-8') as f:
+                for it in json.load(f).get('items', []):
+                    tally.setdefault(it.get('cat', ''), {}).setdefault(it.get('p'), 0)
+                    tally[it.get('cat', '')][it.get('p')] += 1
+        for cat, by in sorted(tally.items()):
+            short = [v for v in (200, 400, 600) if by.get(v, 0) < 2]
+            if short:
+                errors.append('packs/%s: category %r has under two at %s'
+                              % (game, cat, ', '.join(str(v) for v in short)))
     if errors:
         print('\n'.join(errors))
         sys.exit(1)
@@ -116,13 +150,20 @@ def main():
             old = json.load(f)
     except Exception:
         old = {'version': 0, 'packs': []}
-    version = old.get('version', 0) + (0 if old.get('packs') == packs else 1)
+    same = old.get('packs') == packs and old.get('house', []) == house
+    version = old.get('version', 0) + (0 if same else 1)
+    out = {'version': version, 'packs': packs}
+    # "house" only appears once there is something in it, so the file a TV reads stays as it was.
+    if house:
+        out['house'] = house
     with open(path, 'w', encoding='utf-8') as f:
-        json.dump({'version': version, 'packs': packs}, f, ensure_ascii=False, indent=1)
+        json.dump(out, f, ensure_ascii=False, indent=1)
         f.write('\n')
-    total = sum(p['n'] for p in packs)
-    print('manifest v%d: %d packs, %d items' % (version, len(packs), total))
-    for p in packs:
+    every = packs + house
+    total = sum(p['n'] for p in every)
+    print('manifest v%d: %d packs (%d of them house), %d items'
+          % (version, len(every), len(house), total))
+    for p in every:
         print('  %-28s %4d' % (p['id'], p['n']))
 
 

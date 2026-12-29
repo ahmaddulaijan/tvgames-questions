@@ -1,0 +1,540 @@
+{
+ "id": "seenjeem-bait-medium-0014",
+ "game": "seenjeem-bait",
+ "level": "medium",
+ "set": "بيت أحمد",
+ "items": [
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 200,
+   "q": "ما معنى «See you later»؟",
+   "a": "أراك لاحقاً",
+   "id": "seenjeem-bait-medium-0014-000"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 200,
+   "q": "ما معنى «Welcome»؟",
+   "a": "أهلاً وسهلاً",
+   "id": "seenjeem-bait-medium-0014-001"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 200,
+   "q": "ما معنى «Thank you»؟",
+   "a": "شكراً لك",
+   "id": "seenjeem-bait-medium-0014-002"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 200,
+   "q": "ما معنى «You are welcome»؟",
+   "a": "عفواً",
+   "id": "seenjeem-bait-medium-0014-003"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 200,
+   "q": "ما معنى «Excuse me»؟",
+   "a": "عذراً",
+   "id": "seenjeem-bait-medium-0014-004"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 200,
+   "q": "ما معنى «Sorry»؟",
+   "a": "آسف",
+   "id": "seenjeem-bait-medium-0014-005"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«مرحباً»؟",
+   "a": "Hello",
+   "id": "seenjeem-bait-medium-0014-006"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«صباح الخير»؟",
+   "a": "Good morning",
+   "id": "seenjeem-bait-medium-0014-007"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«مساء الخير»؟",
+   "a": "Good evening",
+   "id": "seenjeem-bait-medium-0014-008"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«مع السلامة»؟",
+   "a": "Goodbye",
+   "id": "seenjeem-bait-medium-0014-009"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«سعدت بلقائك»؟",
+   "a": "Nice to meet you",
+   "id": "seenjeem-bait-medium-0014-010"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«كيف حالك؟»؟",
+   "a": "How are you?",
+   "id": "seenjeem-bait-medium-0014-011"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«أنا بخير، شكراً»؟",
+   "a": "I am fine, thanks",
+   "id": "seenjeem-bait-medium-0014-012"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«ما اسمك؟»؟",
+   "a": "What is your name?",
+   "id": "seenjeem-bait-medium-0014-013"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«اسمي أحمد»؟",
+   "a": "My name is Ahmad",
+   "id": "seenjeem-bait-medium-0014-014"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«من أين أنت؟»؟",
+   "a": "Where are you from?",
+   "id": "seenjeem-bait-medium-0014-015"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«أنا من المملكة العربية السعودية»؟",
+   "a": "I am from Saudi Arabia",
+   "id": "seenjeem-bait-medium-0014-016"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«كم عمرك؟»؟",
+   "a": "How old are you?",
+   "id": "seenjeem-bait-medium-0014-017"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«عمري اثنتا عشرة سنة»؟",
+   "a": "I am twelve",
+   "id": "seenjeem-bait-medium-0014-018"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ماذا نقول بالإنجليزي لـ«تشرفت بمعرفتك»؟",
+   "a": "Pleased to meet you",
+   "id": "seenjeem-bait-medium-0014-019"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما الجنسية من Saudi Arabia؟",
+   "a": "Saudi",
+   "id": "seenjeem-bait-medium-0014-020"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما الجنسية من Egypt؟",
+   "a": "Egyptian",
+   "id": "seenjeem-bait-medium-0014-021"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما الجنسية من Japan؟",
+   "a": "Japanese",
+   "id": "seenjeem-bait-medium-0014-022"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما الجنسية من China؟",
+   "a": "Chinese",
+   "id": "seenjeem-bait-medium-0014-023"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما الجنسية من France؟",
+   "a": "French",
+   "id": "seenjeem-bait-medium-0014-024"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما الجنسية من Britain؟",
+   "a": "British",
+   "id": "seenjeem-bait-medium-0014-025"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما الجنسية من America؟",
+   "a": "American",
+   "id": "seenjeem-bait-medium-0014-026"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما الجنسية من India؟",
+   "a": "Indian",
+   "id": "seenjeem-bait-medium-0014-027"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما الجنسية من Turkey؟",
+   "a": "Turkish",
+   "id": "seenjeem-bait-medium-0014-028"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما الجنسية من Italy؟",
+   "a": "Italian",
+   "id": "seenjeem-bait-medium-0014-029"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "أكمل: I ___ playing football.",
+   "a": "like",
+   "id": "seenjeem-bait-medium-0014-030"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "أكمل: He ___ swimming every day.",
+   "a": "goes",
+   "id": "seenjeem-bait-medium-0014-031"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "أكمل: She ___ reading books.",
+   "a": "likes",
+   "id": "seenjeem-bait-medium-0014-032"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "أكمل: They ___ playing in the garden now.",
+   "a": "are",
+   "id": "seenjeem-bait-medium-0014-033"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "أكمل: I ___ doing my homework now.",
+   "a": "am",
+   "id": "seenjeem-bait-medium-0014-034"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "أكمل: He ___ washing the dishes now.",
+   "a": "is",
+   "id": "seenjeem-bait-medium-0014-035"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "أكمل: I can ___ very fast.",
+   "a": "run",
+   "id": "seenjeem-bait-medium-0014-036"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما نفي can؟",
+   "a": "can't / cannot",
+   "id": "seenjeem-bait-medium-0014-037"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "أكمل بالسؤال: ___ you swim? — Yes, I can.",
+   "a": "Can",
+   "id": "seenjeem-bait-medium-0014-038"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "أكمل: There ___ a shark in the sea.",
+   "a": "is",
+   "id": "seenjeem-bait-medium-0014-039"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "أكمل: There ___ many fish in the sea.",
+   "a": "are",
+   "id": "seenjeem-bait-medium-0014-040"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "ما الفرق بين there is و there are؟",
+   "a": "is للمفرد و are للجمع",
+   "id": "seenjeem-bait-medium-0014-041"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "أكمل: Every day he ___ the bed.",
+   "a": "makes",
+   "id": "seenjeem-bait-medium-0014-042"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "أكمل: On Friday we ___ the car.",
+   "a": "wash",
+   "id": "seenjeem-bait-medium-0014-043"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى have to؟",
+   "a": "يجب عليه",
+   "id": "seenjeem-bait-medium-0014-044"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "أكمل: I ___ to clean my room.",
+   "a": "have",
+   "id": "seenjeem-bait-medium-0014-045"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "أكمل: He ___ to help his mother.",
+   "a": "has",
+   "id": "seenjeem-bait-medium-0014-046"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما السؤال عن الهواية؟",
+   "a": "What is your hobby?",
+   "id": "seenjeem-bait-medium-0014-047"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما السؤال عن الرياضة المفضلة؟",
+   "a": "What is your favourite sport?",
+   "id": "seenjeem-bait-medium-0014-048"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "بماذا نجيب على: «Do you like swimming?»",
+   "a": "Yes, I do / No, I don’t",
+   "id": "seenjeem-bait-medium-0014-049"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما أكبر حيوان في البحر؟",
+   "a": "The blue whale",
+   "id": "seenjeem-bait-medium-0014-050"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "كم ذراعاً للأخطبوط بالإنجليزي؟",
+   "a": "eight",
+   "id": "seenjeem-bait-medium-0014-051"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "بماذا تتنفس الأسماك بالإنجليزي؟",
+   "a": "with gills",
+   "id": "seenjeem-bait-medium-0014-052"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما الحيوان البحري الذي يُعد من الثدييات؟",
+   "a": "The dolphin and the whale",
+   "id": "seenjeem-bait-medium-0014-053"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "ما معنى sea animals؟",
+   "a": "حيوانات البحر",
+   "id": "seenjeem-bait-medium-0014-054"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما ضمائر الفاعل بالإنجليزي؟",
+   "a": "I, you, he, she, it, we, they",
+   "id": "seenjeem-bait-medium-0014-055"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما صفة الملكية لـ I؟",
+   "a": "my",
+   "id": "seenjeem-bait-medium-0014-056"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما صفة الملكية لـ he؟",
+   "a": "his",
+   "id": "seenjeem-bait-medium-0014-057"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما صفة الملكية لـ she؟",
+   "a": "her",
+   "id": "seenjeem-bait-medium-0014-058"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما صفة الملكية لـ they؟",
+   "a": "their",
+   "id": "seenjeem-bait-medium-0014-059"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما صفة الملكية لـ we؟",
+   "a": "our",
+   "id": "seenjeem-bait-medium-0014-060"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "ما صفة الملكية لـ you؟",
+   "a": "your",
+   "id": "seenjeem-bait-medium-0014-061"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى favourite؟",
+   "a": "المفضل",
+   "id": "seenjeem-bait-medium-0014-062"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى always؟",
+   "a": "دائماً",
+   "id": "seenjeem-bait-medium-0014-063"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى usually؟",
+   "a": "عادةً",
+   "id": "seenjeem-bait-medium-0014-064"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى sometimes؟",
+   "a": "أحياناً",
+   "id": "seenjeem-bait-medium-0014-065"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى never؟",
+   "a": "أبداً",
+   "id": "seenjeem-bait-medium-0014-066"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "ماذا نسمي الكلمات always و usually و never؟",
+   "a": "ظروف التكرار",
+   "id": "seenjeem-bait-medium-0014-067"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى every day؟",
+   "a": "كل يوم",
+   "id": "seenjeem-bait-medium-0014-068"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى once a week؟",
+   "a": "مرة في الأسبوع",
+   "id": "seenjeem-bait-medium-0014-069"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى twice a week؟",
+   "a": "مرتين في الأسبوع",
+   "id": "seenjeem-bait-medium-0014-070"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى help؟",
+   "a": "يساعد",
+   "id": "seenjeem-bait-medium-0014-071"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى clean؟",
+   "a": "ينظف",
+   "id": "seenjeem-bait-medium-0014-072"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى tidy؟",
+   "a": "يرتب",
+   "id": "seenjeem-bait-medium-0014-073"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 400,
+   "q": "ما معنى together؟",
+   "a": "معاً",
+   "id": "seenjeem-bait-medium-0014-074"
+  },
+  {
+   "cat": "إنجليزي صف سادس",
+   "p": 600,
+   "q": "ما معنى responsibility؟",
+   "a": "مسؤولية",
+   "id": "seenjeem-bait-medium-0014-075"
+  }
+ ]
+}

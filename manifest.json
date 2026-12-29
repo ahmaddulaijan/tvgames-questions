@@ -1,5 +1,5 @@
 {
- "version": 17,
+ "version": 18,
  "packs": [
   {
    "id": "act-medium-0001",
@@ -630,6 +630,274 @@
    "level": "medium",
    "file": "packs/wordle/medium-0010.json",
    "n": 78
+  }
+ ],
+ "house": [
+  {
+   "id": "seenjeem-bait-medium-0001",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0001.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0002",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0002.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0003",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0003.json",
+   "n": 124
+  },
+  {
+   "id": "seenjeem-bait-medium-0004",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0004.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0005",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0005.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0006",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0006.json",
+   "n": 114
+  },
+  {
+   "id": "seenjeem-bait-medium-0007",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0007.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0008",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0008.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0009",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0009.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0010",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0010.json",
+   "n": 74
+  },
+  {
+   "id": "seenjeem-bait-medium-0011",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0011.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0012",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0012.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0013",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0013.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0014",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0014.json",
+   "n": 76
+  },
+  {
+   "id": "seenjeem-bait-medium-0015",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0015.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0016",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0016.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0017",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0017.json",
+   "n": 106
+  },
+  {
+   "id": "seenjeem-bait-medium-0018",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0018.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0019",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0019.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0020",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0020.json",
+   "n": 166
+  },
+  {
+   "id": "seenjeem-bait-medium-0021",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0021.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0022",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0022.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0023",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0023.json",
+   "n": 154
+  },
+  {
+   "id": "seenjeem-bait-medium-0024",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0024.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0025",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0025.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0026",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0026.json",
+   "n": 111
+  },
+  {
+   "id": "seenjeem-bait-medium-0027",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0027.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0028",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0028.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0029",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0029.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0030",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0030.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0031",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0031.json",
+   "n": 140
+  },
+  {
+   "id": "seenjeem-bait-medium-0032",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0032.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0033",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0033.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0034",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0034.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0035",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0035.json",
+   "n": 107
+  },
+  {
+   "id": "seenjeem-bait-medium-0036",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0036.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0037",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0037.json",
+   "n": 200
+  },
+  {
+   "id": "seenjeem-bait-medium-0038",
+   "game": "seenjeem-bait",
+   "level": "medium",
+   "file": "packs/seenjeem-bait/medium-0038.json",
+   "n": 114
   }
  ]
 }
